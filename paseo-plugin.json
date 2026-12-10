@@ -1,0 +1,7 @@
+{
+  "id": "antigravity-usage-refresh",
+  "name": "Antigravity Usage Auto-Refresh",
+  "requirements": {
+    "paseo": ">=0.20.3"
+  }
+}
